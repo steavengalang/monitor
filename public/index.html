@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyNet Monitor & Chat</title>
+    <!-- Font Keren -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <!-- HEADER -->
+        <header>
+            <div class="brand">
+                <i class="fa-solid fa-server"></i> SKYNET
+            </div>
+            <div class="status">
+                <span class="dot"></span> Live System
+            </div>
+        </header>
+
+        <!-- MONITORING GRID -->
+        <section id="monitor-grid" class="monitor-grid">
+            <!-- Kartu server muncul otomatis disini -->
+        </section>
+
+        <!-- CHAT SECTION -->
+        <section class="chat-section">
+            <div class="chat-header">
+                <h3><i class="fa-solid fa-comments"></i> Team Chat</h3>
+            </div>
+            
+            <div id="msg-list" class="chat-messages">
+                <div class="msg-system">System initialized. Welcome to SkyNet.</div>
+            </div>
+
+            <form id="chat-form" class="chat-input-area">
+                <input type="text" id="msg-input" placeholder="Type command..." autocomplete="off">
+                <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+        </section>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
